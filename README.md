@@ -49,6 +49,11 @@ npx http-server
 
 **Note:** Keep your API key private! Don't share it or commit it to public repositories.
 
+## Project Preview
+<img width="1554" height="735" alt="image" src="https://github.com/user-attachments/assets/1acf9d60-9b96-472e-8595-f52e9e42655f" />
+<img width="1007" height="852" alt="image" src="https://github.com/user-attachments/assets/9d68a45e-a82b-411f-9655-f6649470f446" />
+
+
 ## Usage
 
 1. Person A enters their favorite movie
@@ -64,4 +69,5 @@ npx http-server
 - Lucide Icons
 
 ## License
+
 MIT License - feel free to use and modify!
